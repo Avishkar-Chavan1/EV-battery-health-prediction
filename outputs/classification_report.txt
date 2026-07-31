@@ -1,0 +1,11 @@
+Accuracy: 0.9050
+
+              precision    recall  f1-score   support
+
+    Critical       0.91      0.90      0.90       277
+     Healthy       0.94      0.92      0.93       444
+    Moderate       0.87      0.89      0.88       479
+
+    accuracy                           0.91      1200
+   macro avg       0.91      0.90      0.91      1200
+weighted avg       0.91      0.91      0.91      1200
